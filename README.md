@@ -43,7 +43,7 @@ I'm a software engineering student at Université Laval, in Québec City. I writ
 
 ## Blender
 
-I fix bugs in Blender's C++ code: fluid particles that disappeared from the final render, geometry data display in the 3D viewport, and audio-video sync in the media encoder.
+[Active Blender contributor](https://projects.blender.org/Nour-Belghazi?tab=activity)
 
 ## Tools I use
 
