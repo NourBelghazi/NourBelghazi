@@ -1,6 +1,6 @@
 <p><img src="banner.png" width="100%" alt="Nour Belghazi, C++ and graphics programming. A helmet drawn by my DirectX 12 renderer, half as surface normals, half fully shaded."></p>
 
-I'm a software engineering student at Université Laval, in Québec City. I write renderers in C++, contribute to Blender, and lead weekly Advanced C++ labs for two groups of about twenty students.
+I'm a software engineering student at Université Laval, in Québec City. I write renderers in C++ and contribute to Blender. I also led weekly Advanced C++ labs for two groups of about twenty students.
 
 [Portfolio](https://nourbelghazi.github.io/) · [Résumé](https://nourbelghazi.github.io/cv.pdf) · [CV en français](https://nourbelghazi.github.io/cv-fr.pdf) · [Blender contributions](https://projects.blender.org/Nour-Belghazi?tab=activity)
 
